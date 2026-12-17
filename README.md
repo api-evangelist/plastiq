@@ -64,5 +64,146 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Plastiq is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://plastiq.com
+Plastiq provides a business payment platform that enables companies to pay vendors, contractors, and other expenses using credit cards, even when merchants do not accept cards directly. The service offers extended payment terms, short‑term financing, global payments, and an embeddable B2B payment API for seamless integration. Targeted at e‑commerce, construction, logistics, manufacturing, and other B2B sectors, Plastiq helps improve cash flow and simplify accounts payable and receivable processes.
+
+**Areas:** Payments · B2B · FinTech · API · Business
+
+## Plastiq on APIs.io
+
+Everything profiled for Plastiq is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/plastiq/](https://apis.io/providers/plastiq/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [Plastiq Billers API](https://apis.io/apis/plastiq/plastiq-billers-api/) — The Billers API from Plastiq, for billers.
+- [Plastiq Categories API](https://apis.io/apis/plastiq/plastiq-categories-api/) — The Categories API from Plastiq, for categories.
+- [Plastiq Client Secrets API](https://apis.io/apis/plastiq/plastiq-clientsecrets-api/) — The ClientSecrets API from Plastiq, for clientsecrets.
+- [Plastiq Documents API](https://apis.io/apis/plastiq/plastiq-documents-api/) — The Documents API from Plastiq, for documents.
+- [Plastiq Payers API](https://apis.io/apis/plastiq/plastiq-payers-api/) — The Payers API from Plastiq, for payers.
+- [Plastiq Payment Methods API](https://apis.io/apis/plastiq/plastiq-payment-methods-api/) — The Payment Methods API from Plastiq, for payment methods.
+- [Plastiq Payments API](https://apis.io/apis/plastiq/plastiq-payments-api/) — The Payments API from Plastiq, for payments.
+- [Plastiq Recipients API](https://apis.io/apis/plastiq/plastiq-recipients-api/) — The recipient is the party (usually a business) to whom funds are sent. This is usually a business address or bank account.
+- [Plastiq Webhooks Notifications API](https://apis.io/apis/plastiq/plastiq-webhooks-notifications-api/) — The Webhooks Notifications API from Plastiq, for webhooks notifications.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Plastiq Webhooks](https://apis.io/asyncapis/plastiq/plastiq-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Plastiq Agentic Access](https://apis.io/agentic-access/plastiq/plastiq-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CreateRecipientRequest](https://apis.io/schemas/plastiq/plastiq-create-recipient-request/)
+- [Payer](https://apis.io/schemas/plastiq/plastiq-payer/)
+- [Payment](https://apis.io/schemas/plastiq/plastiq-payment/)
+- [PaymentIntent](https://apis.io/schemas/plastiq/plastiq-payment-intent/)
+- [Recipient](https://apis.io/schemas/plastiq/plastiq-recipient/)
+- [WireConfirmation](https://apis.io/schemas/plastiq/plastiq-wire-confirmation/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Plastiq Context](https://apis.io/jsonld/plastiq/plastiq-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Plastiq API Rules](https://apis.io/rules/plastiq/plastiq-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Plastiq Authentication](https://apis.io/security/plastiq/plastiq-authentication/)
+- [Plastiq Domain Security](https://apis.io/security/plastiq/plastiq-domain-security/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Plastiq Rate Limits](https://apis.io/rate-limits/plastiq/plastiq-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://plastiq.com)
+- [Documentation](https://docs.developer.plastiq.com)
+- [Getting started](https://docs.developer.plastiq.com/docs/setup)
+- [API reference](https://docs.developer.plastiq.com/reference)
+- [Pricing](https://plastiq.com/pricing/)
+- [Blog](https://plastiq.com/blog/)
+- [Security](https://www.plastiq.com/security/)
+
+## API Evangelist rating
+
+**Kin Score 51.8** — developing · rubric 0.30.0 · scored 2026-12-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 65.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 33.8 |
+| Developer ergonomics | 66.0 |
+| Access clarity | 8.5 |
+
+**Agent readiness 54.5** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 15.2** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/plastiq/](https://apis.io/providers/plastiq/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Plastiq: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/plastiq/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
